@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Golden Retriever Grooming Styles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Golden Retriever</h1>
+    <p class="tagline">Breed profile &amp; grooming styles</p>
+  </header>
+  <main>
+    <div class="breed-container">
+      <section class="breed-description">
+        <p>The Golden Retriever is an exuberant Scottish gundog of great beauty and stands among the world’s most popular dog breeds. They are serious workers at hunting and field work, serve as guides for the blind, and have an endearing love of life when not at work.【82836398140967†L20-L24】</p>
+      </section>
+      <section class="style-list">
+        <h2>Recommended grooming styles</h2>
+        <ul>
+          <li><strong>Kennel Cut:</strong> A simple, low‑maintenance trim that keeps hair short around the body and face, making it ideal for active retrievers and busy owners【238484263553862†L186-L191】.</li>
+          <li><strong>Summer Cut:</strong> Hair is trimmed short to help keep your Golden Retriever cool during warm weather while still retaining their natural look【238484263553862†L236-L242】.</li>
+          <li><strong>Puppy Cut:</strong> This versatile style keeps hair to one length around the body and can be adapted to the seasons, giving your retriever a youthful appearance【238484263553862†L264-L271】.</li>
+        </ul>
+      </section>
+      <section class="style-selector">
+        <label for="style-select">Choose a style:</label>
+        <select id="style-select"></select>
+      </section>
+      <section class="gallery" id="image-gallery"></section>
+      <a href="index.html" class="back-link">&larr; Back to breed list</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Dog Grooming Guide</p>
+  </footer>
+  <script>
+    const goldenRetrieverStyles = [
+      {
+        name: 'Kennel Cut',
+        images: [
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_6194.jpg',
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_281.jpg'
+        ]
+      },
+      {
+        name: 'Summer Cut',
+        images: [
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_825.jpg',
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_3738.jpg'
+        ]
+      },
+      {
+        name: 'Puppy Cut',
+        images: [
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_5.jpg',
+          'https://images.dog.ceo/breeds/retriever-golden/n02099601_2358.jpg'
+        ]
+      }
+    ];
+    // Initialize the page once the DOM and the shared script have finished loading.  
+    // Without waiting for DOMContentLoaded the call may execute before
+    // initializePage is defined, since script.js is loaded with the defer
+    // attribute.  
+    window.addEventListener('DOMContentLoaded', function () {
+      initializePage('Golden Retriever', goldenRetrieverStyles);
+    });
+  </script>
+</body>
+</html>

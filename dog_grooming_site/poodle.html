@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poodle Grooming Styles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Poodle</h1>
+    <p class="tagline">Breed profile &amp; grooming styles</p>
+  </header>
+  <main>
+    <div class="breed-container">
+      <section class="breed-description">
+        <p>Poodles are incredibly intelligent, active and people‑oriented dogs. They love to swim, play fetch and excel in dog sports. Their high intelligence and adaptable nature make them eager to listen to their owners【58361426804397†L35-L48】. Poodles have a luxurious, long, curly coat that comes in many colours, sheds minimally and needs regular grooming to prevent matting【58361426804397†L60-L70】.</p>
+      </section>
+      <section class="style-list">
+        <h2>Recommended grooming styles</h2>
+        <ul>
+          <li><strong>Teddy Bear Cut:</strong> Keeps hair even and short (about one to two inches) around the body while leaving the face slightly longer for a softer, cuddly look【238484263553862†L195-L203】.</li>
+          <li><strong>Lamb Cut:</strong> Hair on the torso and chest is cut short while the fur on the legs is kept longer to showcase the Poodle’s characteristic curls【238484263553862†L214-L219】.</li>
+          <li><strong>Poodle Cut:</strong> Hair is cut short on the body but left longer around the neck and head, giving the coat bounce and volume; this classic style requires regular upkeep【238484263553862†L228-L234】.</li>
+        </ul>
+      </section>
+      <section class="style-selector">
+        <label for="style-select">Choose a style:</label>
+        <select id="style-select"></select>
+      </section>
+      <section class="gallery" id="image-gallery"></section>
+      <a href="index.html" class="back-link">&larr; Back to breed list</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Dog Grooming Guide</p>
+  </footer>
+  <script>
+    const poodleStyles = [
+      {
+        name: 'Teddy Bear Cut',
+        images: [
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_1572.jpg',
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_1728.jpg'
+        ]
+      },
+      {
+        name: 'Lamb Cut',
+        images: [
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_7448.jpg',
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_4046.jpg'
+        ]
+      },
+      {
+        name: 'Poodle Cut',
+        images: [
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_1344.jpg',
+          'https://images.dog.ceo/breeds/poodle-standard/n02113799_5227.jpg'
+        ]
+      }
+    ];
+    // Initialize the page after DOM content is loaded to ensure that
+    // initializePage from script.js has been defined.  
+    window.addEventListener('DOMContentLoaded', function () {
+      initializePage('Poodle', poodleStyles);
+    });
+  </script>
+</body>
+</html>

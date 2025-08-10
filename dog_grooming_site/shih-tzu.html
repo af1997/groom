@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shih Tzu Grooming Styles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Shih Tzu</h1>
+    <p class="tagline">Breed profile &amp; grooming styles</p>
+  </header>
+  <main>
+    <div class="breed-container">
+      <section class="breed-description">
+        <p>The Shih Tzu, sometimes called the “Lion Dog,” originates from China and is thought to be a cross between the Lhasa Apso and the Pekingese. These playful, affectionate and outgoing lapdogs are highly adaptable and love to be around their humans. They are best known for their big expressive eyes, short faces and long, flowing coats【653565651584443†L30-L63】.</p>
+      </section>
+      <section class="style-list">
+        <h2>Recommended grooming styles</h2>
+        <ul>
+          <li><strong>Top Knot:</strong> Hair is gathered into a ponytail on top of the head and secured with a bow or barrette, keeping it out of the eyes while giving a clean and posh look【238484263553862†L204-L213】.</li>
+          <li><strong>Puppy Cut:</strong> Hair is cut to a uniform length for a low‑maintenance style; often recommended for Shih Tzu to reduce daily brushing【238484263553862†L264-L271】【653565651584443†L56-L64】.</li>
+          <li><strong>Lamb Cut:</strong> The torso and chest are clipped short while the fur on the legs is left longer, creating a soft and stylish outline【238484263553862†L214-L219】.</li>
+        </ul>
+      </section>
+      <section class="style-selector">
+        <label for="style-select">Choose a style:</label>
+        <select id="style-select"></select>
+      </section>
+      <section class="gallery" id="image-gallery"></section>
+      <a href="index.html" class="back-link">&larr; Back to breed list</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Dog Grooming Guide</p>
+  </footer>
+  <script>
+    const shihTzuStyles = [
+      {
+        name: 'Top Knot',
+        images: [
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_7100.jpg',
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_1259.jpg'
+        ]
+      },
+      {
+        name: 'Puppy Cut',
+        images: [
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_7170.jpg',
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_46.jpg'
+        ]
+      },
+      {
+        name: 'Lamb Cut',
+        images: [
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_11766.jpg',
+          'https://images.dog.ceo/breeds/shihtzu/n02086240_12796.jpg'
+        ]
+      }
+    ];
+    // Defer initialization until the DOM is loaded and script.js is available.
+    window.addEventListener('DOMContentLoaded', function () {
+      initializePage('Shih Tzu', shihTzuStyles);
+    });
+  </script>
+</body>
+</html>

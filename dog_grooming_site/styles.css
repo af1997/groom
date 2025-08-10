@@ -1,0 +1,152 @@
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  background-color: #76a8dc;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.site-header .tagline {
+  margin: 0;
+  font-weight: 300;
+  font-size: 1.1rem;
+}
+
+/* Breed grid on index page */
+.breed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.breed-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.breed-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.breed-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.breed-card h2 {
+  font-size: 1.2rem;
+  margin: 0;
+  padding: 0.75rem 1rem 1.25rem;
+  text-align: center;
+}
+
+/* Breed pages */
+.breed-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.breed-container h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.breed-description {
+  margin-bottom: 1.5rem;
+}
+
+.style-list {
+  margin-bottom: 1.5rem;
+}
+
+.style-list ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.style-list li {
+  margin-bottom: 0.5rem;
+}
+
+.style-selector {
+  margin: 1rem 0;
+}
+
+.style-selector label {
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.style-selector select {
+  padding: 0.4rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  text-decoration: none;
+  color: #76a8dc;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f1f1f1;
+  font-size: 0.9rem;
+  color: #666;
+}

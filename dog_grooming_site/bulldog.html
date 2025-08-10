@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bulldog Grooming Styles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bulldog</h1>
+    <p class="tagline">Breed profile &amp; grooming styles</p>
+  </header>
+  <main>
+    <div class="breed-container">
+      <section class="breed-description">
+        <p>The Bulldog is kind but courageous and has a thick‑set, low‑slung body with a famous “sourmug” face. Despite their tough looks, Bulldogs are friendly, dignified and loyal companions who adapt well to both town and country living【389892241801190†L20-L23】.</p>
+      </section>
+      <section class="style-list">
+        <h2>Recommended grooming styles</h2>
+        <ul>
+          <li><strong>Kennel Cut:</strong> A straightforward, low‑maintenance trim that keeps hair short around the body and face—perfect for the Bulldog’s short coat【238484263553862†L186-L191】.</li>
+          <li><strong>Summer Cut:</strong> A slightly shorter trim that helps your Bulldog stay cool in the warmer months while retaining its natural look【238484263553862†L236-L242】.</li>
+          <li><strong>Puppy Cut:</strong> Hair is cut to an even length, giving a soft, neat appearance and making at‑home care simple【238484263553862†L264-L271】.</li>
+        </ul>
+      </section>
+      <section class="style-selector">
+        <label for="style-select">Choose a style:</label>
+        <select id="style-select"></select>
+      </section>
+      <section class="gallery" id="image-gallery"></section>
+      <a href="index.html" class="back-link">&larr; Back to breed list</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Dog Grooming Guide</p>
+  </footer>
+  <script>
+    const bulldogStyles = [
+      {
+        name: 'Kennel Cut',
+        images: [
+          'https://images.dog.ceo/breeds/bulldog-english/mami.jpg',
+          'https://images.dog.ceo/breeds/bulldog-english/bunz.jpg'
+        ]
+      },
+      {
+        name: 'Summer Cut',
+        images: [
+          'https://images.dog.ceo/breeds/bulldog-french/n02108915_5319.jpg',
+          'https://images.dog.ceo/breeds/bulldog-french/n02108915_4303.jpg'
+        ]
+      },
+      {
+        name: 'Puppy Cut',
+        images: [
+          'https://images.dog.ceo/breeds/bulldog-french/n02108915_5087.jpg',
+          'https://images.dog.ceo/breeds/bulldog-french/n02108915_2307.jpg'
+        ]
+      }
+    ];
+    // Initialize the page after the DOM and script.js are ready.  
+    window.addEventListener('DOMContentLoaded', function () {
+      initializePage('Bulldog', bulldogStyles);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>German Shepherd Grooming Styles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>German Shepherd</h1>
+    <p class="tagline">Breed profile &amp; grooming styles</p>
+  </header>
+  <main>
+    <div class="breed-container">
+      <section class="breed-description">
+        <p>Generally considered the dog world’s finest all‑purpose worker, the German Shepherd Dog is a large, agile and muscular breed of noble character and high intelligence. These loyal, confident and courageous dogs are steady companions who excel at many jobs【586621894452256†L20-L23】.</p>
+      </section>
+      <section class="style-list">
+        <h2>Recommended grooming styles</h2>
+        <ul>
+          <li><strong>Kennel Cut:</strong> A neat, short trim that makes upkeep easy and keeps hair close to the body and face【238484263553862†L186-L191】.</li>
+          <li><strong>Summer Cut:</strong> Hair is trimmed shorter to keep your dog cool while maintaining the integrity of their double coat【238484263553862†L236-L242】.</li>
+          <li><strong>Lion Cut:</strong> A bold look where hair is shaved or cut short around the body except for the legs, face and tail tip, which are left fluffy【238484263553862†L223-L226】.</li>
+        </ul>
+      </section>
+      <section class="style-selector">
+        <label for="style-select">Choose a style:</label>
+        <select id="style-select"></select>
+      </section>
+      <section class="gallery" id="image-gallery"></section>
+      <a href="index.html" class="back-link">&larr; Back to breed list</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Dog Grooming Guide</p>
+  </footer>
+  <script>
+    const germanShepherdStyles = [
+      {
+        name: 'Kennel Cut',
+        images: [
+          'https://images.dog.ceo/breeds/germanshepherd/n02106662_6966.jpg',
+          'https://images.dog.ceo/breeds/germanshepherd/n02106662_18065.jpg'
+        ]
+      },
+      {
+        name: 'Summer Cut',
+        images: [
+          'https://images.dog.ceo/breeds/germanshepherd/n02106662_13123.jpg',
+          'https://images.dog.ceo/breeds/germanshepherd/n02106662_24774.jpg'
+        ]
+      },
+      {
+        name: 'Lion Cut',
+        images: [
+          'https://images.dog.ceo/breeds/germanshepherd/Storm_01.jpg',
+          'https://images.dog.ceo/breeds/germanshepherd/IMG_20200801_005834_050.jpg'
+        ]
+      }
+    ];
+    // Wait for the DOM and script.js to finish loading before initializing the page.
+    window.addEventListener('DOMContentLoaded', function () {
+      initializePage('German Shepherd', germanShepherdStyles);
+    });
+  </script>
+</body>
+</html>
